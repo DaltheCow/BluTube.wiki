@@ -1,8 +1,8 @@
-Welcome to the bluebird wiki!
+Welcome to the blutube wiki!
 
-# Bluebird Proposal
+# BluTube Proposal
 
-[Bluebird Heroku]() (this link doesn't work yet :P)
+[BluTube Heroku]() (bad link)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
