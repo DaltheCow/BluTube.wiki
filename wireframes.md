@@ -1,17 +1,17 @@
 # Wireframes
 
 ## Session Form
-![session-form](/images/session.png)
+![session-form][[/images/session.png]]
 
 ---
 
 ## Channel
-![channel](/images/channel.png)
+![channel][[/images/channel.png]]
 
 ---
 
 ## Video Show
-![video-show](/images/show.png)
+![video-show][[/images/show.png]]
 
 ---
 
@@ -21,9 +21,9 @@
 ---
 
 ## Search
-![user-search](/images/search.png)
+![user-search][[/images/search.png]]
 
 ---
 
 ## Video Index
-![video-index](/images/index.png)
+![video-index][[/images/index.png]]
