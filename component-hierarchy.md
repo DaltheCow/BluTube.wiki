@@ -55,7 +55,17 @@
 
 + `VideoShowContainer` + `VideoShow`
   + Route: `/#/videos/:videoId`
-  + State: `videos[:id]`, `users[:id]`, `ui`
+  + State: `videos`, `videos[:id]`, `users`, `comments`, `replies`, `ui`
+  + Components:
+    + `CommentIndex`
+    + State: `comments`, `replies`, `users`,
+      + `CommentIndexItem`
+        + State: `comments[:id]`, `replies`, `users[:id]`
+        + `RepliesIndex`
+          + State: `replies`, `users`
+          + Components:
+            + `RepliesIndexItem`
+              + State: `replies[:id]`, `users[:id]`
 
 + `VideoSearchContainer` + `VideoSearch`
   + Route: `/#/videos?=SEARCH+TERM`
