@@ -16,7 +16,7 @@
 ---
 
 ## Upload Form
-![upload-form](/images/upload.png)
+![upload-form][[/images/upload.png]]
 
 ---
 
