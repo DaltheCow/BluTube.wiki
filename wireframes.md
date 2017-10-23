@@ -1,24 +1,29 @@
 # Wireframes
 
 ## Session Form
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
+![session-form](/images/session.png)
 
 ---
 
-## Dashboard / Profile
-![dashboard](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_dashboard_page.png)
+## Channel
+![channel](/images/channel.png)
 
 ---
 
-## Chirp Show
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+## Video Show
+![video-show](/images/show.png)
 
 ---
 
-## Chirp Form
-![chirp-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_chirp_form_page.png)
+## Upload Form
+![upload-form](/images/upload.png)
 
 ---
 
-## User Search
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
+## Search
+![user-search](/images/search.png)
+
+---
+
+## Video Index
+![video-index](/images/index.png)
