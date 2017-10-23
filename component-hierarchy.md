@@ -7,48 +7,59 @@
     + `MainPage`
     + `SideBar`
     + `VideoShowPage`
-    + `VideoShowPage`
+    + `VideoIndexPage`
+    + `ChannelPage`
 
 ## NavBar
 + `NavBar`
   + Components:
+    + `SearchBar`
+    + `UploadButton`
     + `SessionButtonsContainer` + `SessionButtons`
       + State: `session`
-
-**Note:** All other components are rendered inside of `MainPage`
-
-## Chirps
-+ `ChirpIndexContainer` + `ChirpIndex`
-  + Route: `/#/dashboard`
-  + State: `chirps`, `users`
+## SideBar
++ `SideBar`
   + Components:
-      + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`, `ui`
-
-+ `ProfileIndexContainer` + `ChirpIndex`
-  + Route: `/#/users/:userId`
-  + State: `chirps`, `users`
-  + Components:
-    + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`, `ui`
-
-+ `ChirpShowContainer` + `ChirpShow`
-  + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`, `users[:id]`, `ui`
-
-+ `ChirpFormContainer` + `ChirpForm`
-  + Route: `/#/chirps/new`
-  + State:`errors.chirpForm`
-
+    + `PageLink`
+      + `PageLinkItem`
+    + `SubscriptionIndex`
+      + `SubscriptionIndexItem`
+        + `Channel Logo`
+        + `Channel Name`
+        + State: `subscriptions`
 ## Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
+## Upload
++ `UploadFormContainer` + `UploadForm`
++ Route: `/#/login` and `/#/signup`
++ State: `errors.upload`
 
-## UsersSearch
-+ `UserSearchIndexContainer` + `UserSearchIndex`
+**Note:** All other components are rendered inside of `MainPage`
+
+## Videos
++ `VideoIndexContainer` + `VideoIndex`
   + Route: `/#/`
-  + State: `ui`
+  + State: `videos`, `users`
   + Components:
-    + `UserSearchIndexItem`
-    + State: none (will be made with separate ajax)
+      + `VideoIndexItem`
+        + State: `videos[:id]`, `users[:id]`, `ui`
+
++ `ChannelIndexContainer` + `VideoIndex`
+  + Route: `/#/users/:userId`
+  + State: `videos`, `users`
+  + Components:
+    + `VideoIndexItem`
+      + State: `videos[:id]`, `users[:id]`, `ui`
+
++ `VideoShowContainer` + `VideoShow`
+  + Route: `/#/videos/:videoId`
+  + State: `videos[:id]`, `users[:id]`, `ui`
+
++ `VideoSearchContainer` + `VideoSearch`
+  + Route: `/#/videos?=SEARCH+TERM`
+  + State: `videos`, `users`
+  + Components:
+    + `VideoIndexItem`
+      + State: `videos[:id]`, `users[:id]`, `ui`
