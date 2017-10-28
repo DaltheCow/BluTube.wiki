@@ -66,7 +66,10 @@
           + Components:
             + `RepliesIndexItem`
               + State: `replies[:id]`, `users[:id]`
-
+    + `RelatedVideoIndex`
+      + State: `videos`, `users`
+      + `RelatedVideoItem`
+        + State: `videos[:id]`, `users[:id]`
 + `VideoSearchContainer` + `VideoSearch`
   + Route: `/#/videos?=SEARCH+TERM`
   + State: `videos`, `users`

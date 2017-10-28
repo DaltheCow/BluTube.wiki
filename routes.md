@@ -46,5 +46,4 @@
 + `/channel/:userId` - channel show
 + `/upload`- upload a video
 + `/videos/:videoId` - video show
-+ `/chirps/:chirpId/edit` - update a chirp
 + `/videos/:videoId/edit` - update a video
